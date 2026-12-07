@@ -1,7 +1,7 @@
 import os
 
-# v2 — sharpened punchline. One sentence, office life, <200 chars.
-JOKE = "My boss calls our team a family, which explains why the only feedback I get is at Thanksgiving and the only thing I inherit is the on-call pager."
+# v3 — sharper, more original: ironic work-life-balance twist. One sentence, <200 chars.
+JOKE = "My company sent around a work-life balance survey at 11 p.m. that was due by 7 a.m."
 
 def main():
     os.makedirs("/output", exist_ok=True)
